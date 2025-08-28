@@ -1,4 +1,4 @@
-use std::f64::consts::E;
+use core::f64::consts::E;
 
 pub const fn bpm_to_milliseconds(bpm: f64, delimiter: Option<i32>) -> f64 {
     60_000.0 / i32_unwrap_or(delimiter, 4) as f64 / bpm

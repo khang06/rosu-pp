@@ -1,4 +1,7 @@
-use std::{borrow::Cow, io, path::Path, str::FromStr};
+use alloc::{
+    borrow::{Cow, ToOwned},
+    vec::Vec,
+};
 
 use rosu_map::{
     section::{general::GameMode, hit_objects::hit_samples::HitSoundType},
@@ -65,17 +68,6 @@ pub struct Beatmap {
 }
 
 impl Beatmap {
-    /// Parse a [`Beatmap`] by providing a path to a `.osu` file.
-    pub fn from_path<P: AsRef<Path>>(path: P) -> Result<Self, io::Error> {
-        rosu_map::from_path(path)
-    }
-
-    /// Parse a [`Beatmap`] by providing the content of a `.osu` file as a
-    /// slice of bytes.
-    pub fn from_bytes(bytes: &[u8]) -> Result<Self, io::Error> {
-        rosu_map::from_bytes(bytes)
-    }
-
     /// Returns a [`BeatmapAttributesBuilder`] to calculate modified beatmap
     /// attributes.
     pub fn attributes(&self) -> BeatmapAttributesBuilder {
@@ -196,16 +188,6 @@ impl Beatmap {
             None => Ok(()),
             Some(err) => Err(err),
         }
-    }
-}
-
-impl FromStr for Beatmap {
-    type Err = io::Error;
-
-    /// Parse a [`Beatmap`] by providing the content of a `.osu` file as a
-    /// string.
-    fn from_str(s: &str) -> Result<Self, Self::Err> {
-        rosu_map::from_str(s)
     }
 }
 

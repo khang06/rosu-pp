@@ -1,4 +1,4 @@
-use std::cmp::{self, Ordering};
+use core::cmp::{self, Ordering};
 
 use rosu_map::section::general::GameMode;
 

@@ -1,20 +1,21 @@
-use std::fmt;
+use core::fmt;
 
 pub use inner::*;
 
 #[cfg(not(feature = "sync"))]
 mod inner {
-    use std::{cell::RefCell, rc::Rc};
+    use alloc::rc::Rc;
+    use core::cell::RefCell;
 
     #[repr(transparent)]
     pub struct RefCount<T>(pub(super) Rc<RefCell<T>>);
 
     #[repr(transparent)]
-    pub struct Weak<T>(pub(super) std::rc::Weak<RefCell<T>>);
+    pub struct Weak<T>(pub(super) alloc::rc::Weak<RefCell<T>>);
 
-    pub type Ref<'a, T> = std::cell::Ref<'a, T>;
+    pub type Ref<'a, T> = core::cell::Ref<'a, T>;
 
-    pub type RefMut<'a, T> = std::cell::RefMut<'a, T>;
+    pub type RefMut<'a, T> = core::cell::RefMut<'a, T>;
 
     impl<T> RefCount<T> {
         pub fn new(inner: T) -> Self {

@@ -1,4 +1,6 @@
-use std::slice::Iter;
+use core::slice::Iter;
+
+use alloc::vec::Vec;
 
 use crate::{
     any::difficulty::object::{HasStartTime, IDifficultyObject, IDifficultyObjects},

@@ -1,7 +1,5 @@
-use std::{
-    borrow::Cow,
-    fmt::{Debug, Formatter, Result as FmtResult},
-};
+use alloc::borrow::Cow;
+use core::fmt::{Debug, Formatter, Result as FmtResult};
 
 use crate::{model::mode::IGameMode, Beatmap};
 

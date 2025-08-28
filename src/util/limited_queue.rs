@@ -1,4 +1,4 @@
-use std::ops::Index;
+use core::ops::Index;
 
 /// Efficient counterpart to osu!'s [`LimitedCapacityQueue`] i.e. an indexed
 /// queue with limited capacity.
@@ -91,7 +91,7 @@ impl<T, const N: usize> Index<usize> for LimitedQueue<T, N> {
 
 #[cfg(test)]
 mod test {
-    use std::cmp;
+    use core::cmp;
 
     use super::LimitedQueue;
 

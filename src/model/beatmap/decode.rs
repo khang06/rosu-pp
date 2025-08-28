@@ -1,5 +1,6 @@
-use std::{cmp, error, fmt, slice};
+use core::{cmp, error, fmt, slice};
 
+use alloc::vec::Vec;
 use rosu_map::{
     section::{
         difficulty::{Difficulty, DifficultyKey, ParseDifficultyError},
@@ -230,7 +231,8 @@ impl BeatmapState {
         I: Iterator<Item = &'a str>,
         F: FnOnce(&mut Self, &[&'a str]) -> O,
     {
-        self.point_split.extend(point_split.map(std::ptr::from_ref));
+        self.point_split
+            .extend(point_split.map(core::ptr::from_ref));
         let ptr = self.point_split.as_ptr();
         let len = self.point_split.len();
 

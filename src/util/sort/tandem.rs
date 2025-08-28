@@ -1,4 +1,6 @@
-use std::cmp::Ordering;
+use core::cmp::Ordering;
+
+use alloc::boxed::Box;
 
 /// Stores the sorted order for an initial list so that multiple
 /// lists can be sorted based on that order.

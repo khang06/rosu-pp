@@ -1,5 +1,6 @@
-use std::cmp;
+use core::cmp;
 
+use alloc::vec::Vec;
 use rosu_map::{
     section::{
         general::GameMode, hit_objects::hit_samples::HitSoundType, timing_points::ControlPoint,

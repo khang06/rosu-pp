@@ -1,4 +1,4 @@
-use std::cmp;
+use core::cmp;
 
 use rosu_map::section::hit_objects::hit_samples::HitSoundType;
 

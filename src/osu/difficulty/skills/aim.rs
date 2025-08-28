@@ -1,4 +1,6 @@
-use std::f64::consts::FRAC_PI_2;
+use core::f64::consts::FRAC_PI_2;
+
+use alloc::vec::Vec;
 
 use crate::{
     any::difficulty::{

@@ -1,5 +1,6 @@
-use std::{cmp, mem};
+use core::{cmp, mem};
 
+use alloc::boxed::Box;
 use rosu_map::section::general::GameMode;
 
 use crate::{
@@ -211,7 +212,9 @@ impl ExactSizeIterator for OsuGradualDifficulty {
 }
 
 mod osu_objects {
-    use std::pin::Pin;
+    use core::pin::Pin;
+
+    use alloc::boxed::Box;
 
     use crate::osu::object::OsuObject;
 

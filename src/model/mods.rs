@@ -1,5 +1,6 @@
-use std::fmt::{Debug, Formatter, Result as FmtResult};
+use core::fmt::{Debug, Formatter, Result as FmtResult};
 
+use alloc::borrow::ToOwned;
 use rosu_mods::{
     generated_mods::{
         DifficultyAdjustCatch, DifficultyAdjustMania, DifficultyAdjustOsu, DifficultyAdjustTaiko,

@@ -1,3 +1,4 @@
+use alloc::{boxed::Box, vec::Vec};
 use rosu_map::section::hit_objects::CurveBuffers;
 
 use crate::model::{beatmap::Beatmap, mods::Reflection};

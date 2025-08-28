@@ -1,4 +1,5 @@
-use std::{borrow::Cow, pin::Pin};
+use alloc::borrow::Cow;
+use core::pin::Pin;
 
 use rosu_map::util::Pos;
 

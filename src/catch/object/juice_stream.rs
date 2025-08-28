@@ -1,4 +1,4 @@
-use std::vec::Drain;
+use alloc::vec::{Drain, Vec};
 
 use rosu_map::section::{
     general::GameMode,

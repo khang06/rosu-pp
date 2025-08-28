@@ -1,5 +1,6 @@
-use std::cmp::Ordering;
+use core::cmp::Ordering;
 
+use alloc::vec::Vec;
 use rosu_map::{section::general::GameMode, util::Pos};
 
 use crate::{

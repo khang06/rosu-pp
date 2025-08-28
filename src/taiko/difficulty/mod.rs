@@ -1,5 +1,6 @@
-use std::cmp;
+use core::cmp;
 
+use alloc::vec::Vec;
 use rhythm::preprocessor::RhythmDifficultyPreprocessor;
 use rosu_map::section::general::GameMode;
 use skills::{color::Color, reading::Reading, rhythm::Rhythm, stamina::Stamina};

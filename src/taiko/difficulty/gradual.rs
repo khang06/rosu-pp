@@ -1,4 +1,4 @@
-use std::{cmp, mem, slice::Iter};
+use core::{cmp, mem, slice::Iter};
 
 use rosu_map::section::general::GameMode;
 

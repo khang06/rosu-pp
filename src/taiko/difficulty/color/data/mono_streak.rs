@@ -1,3 +1,5 @@
+use alloc::vec::Vec;
+
 use crate::{
     taiko::{difficulty::object::TaikoDifficultyObject, object::HitType},
     util::sync::{RefCount, Weak},

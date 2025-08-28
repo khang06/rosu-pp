@@ -1,4 +1,5 @@
 use crate::{catch::difficulty::object::CatchDifficultyObject, util::float_ext::FloatExt};
+use alloc::vec::Vec;
 
 define_skill! {
     pub struct Movement: StrainDecaySkill => [CatchDifficultyObject][CatchDifficultyObject] {

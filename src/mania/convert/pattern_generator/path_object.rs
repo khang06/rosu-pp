@@ -1,5 +1,6 @@
-use std::cmp;
+use core::cmp;
 
+use alloc::vec::Vec;
 use rosu_map::section::hit_objects::hit_samples::HitSoundType;
 
 use crate::{

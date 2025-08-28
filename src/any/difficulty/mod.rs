@@ -1,4 +1,4 @@
-use std::{
+use core::{
     fmt::{Debug, Formatter, Result as FmtResult},
     num::NonZeroU64,
 };

@@ -1,4 +1,4 @@
-use std::{
+use core::{
     error::Error,
     fmt::{Display, Formatter, Result as FmtResult},
 };

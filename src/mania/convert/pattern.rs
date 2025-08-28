@@ -1,5 +1,6 @@
-use std::mem;
+use core::mem;
 
+use alloc::vec::Vec;
 use rosu_map::util::Pos;
 
 use crate::model::hit_object::{HitObject, HitObjectKind, HoldNote};

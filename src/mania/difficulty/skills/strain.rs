@@ -1,3 +1,5 @@
+use alloc::{boxed::Box, vec::Vec};
+
 use crate::{
     any::difficulty::object::{HasStartTime, IDifficultyObject},
     mania::difficulty::object::ManiaDifficultyObject,

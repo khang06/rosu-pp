@@ -1,5 +1,6 @@
-use std::{cmp, pin::Pin};
+use core::{cmp, pin::Pin};
 
+use alloc::vec::Vec;
 use rosu_map::section::general::GameMode;
 use skills::{aim::Aim, flashlight::Flashlight, speed::Speed, strain::OsuStrainSkill};
 

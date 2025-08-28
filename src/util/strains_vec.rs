@@ -2,11 +2,13 @@ pub use inner::*;
 
 #[cfg(not(feature = "raw_strains"))]
 mod inner {
-    use std::{
+    use core::{
         iter::{self, Copied},
         mem,
         slice::{self, Iter},
     };
+
+    use alloc::vec::Vec;
 
     use crate::util::hint::{likely, unlikely};
 

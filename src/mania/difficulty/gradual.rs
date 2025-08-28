@@ -1,5 +1,6 @@
-use std::cmp;
+use core::cmp;
 
+use alloc::boxed::Box;
 use rosu_map::section::general::GameMode;
 
 use crate::{

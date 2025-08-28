@@ -1,4 +1,6 @@
-use std::f64::consts::PI;
+use core::f64::consts::PI;
+
+use alloc::vec::Vec;
 
 use crate::{
     taiko::difficulty::{

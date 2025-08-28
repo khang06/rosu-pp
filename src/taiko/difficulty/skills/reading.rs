@@ -2,6 +2,7 @@ use crate::{
     taiko::difficulty::object::{TaikoDifficultyObject, TaikoDifficultyObjects},
     util::{difficulty::logistic, sync::Weak},
 };
+use alloc::vec::Vec;
 
 define_skill! {
     #[derive(Clone)]

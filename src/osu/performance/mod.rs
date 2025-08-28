@@ -1,4 +1,5 @@
-use std::{borrow::Cow, cmp};
+use alloc::borrow::Cow;
+use core::cmp;
 
 use rosu_map::section::general::GameMode;
 

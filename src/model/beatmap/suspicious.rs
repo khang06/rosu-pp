@@ -1,4 +1,4 @@
-use std::{cmp, error, fmt, ops::ControlFlow};
+use core::{cmp, error, fmt, ops::ControlFlow};
 
 use rosu_map::{section::general::GameMode, util::Pos};
 

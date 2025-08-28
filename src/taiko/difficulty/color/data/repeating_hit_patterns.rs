@@ -1,4 +1,6 @@
-use std::cmp;
+use core::cmp;
+
+use alloc::vec::Vec;
 
 use crate::{
     taiko::difficulty::object::TaikoDifficultyObject,

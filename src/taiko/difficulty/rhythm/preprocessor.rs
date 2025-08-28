@@ -1,3 +1,5 @@
+use alloc::vec::Vec;
+
 use crate::{
     taiko::difficulty::object::{TaikoDifficultyObject, TaikoDifficultyObjects},
     util::{interval_grouping::group_by_interval, sync::RefCount},

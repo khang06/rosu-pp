@@ -1,3 +1,5 @@
+use alloc::vec::Vec;
+
 use crate::util::float_ext::FloatExt;
 
 use super::sync::{RefCount, Weak};

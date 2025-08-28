@@ -1,4 +1,5 @@
-use std::cmp;
+use alloc::vec::Vec;
+use core::cmp;
 
 use crate::{
     any::difficulty::{

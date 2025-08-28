@@ -1,4 +1,4 @@
-use std::cmp;
+use core::cmp;
 
 use rosu_map::section::general::GameMode;
 
@@ -410,8 +410,7 @@ impl<'map> ManiaPerformance<'map> {
                 } else {
                     target - f64::from(60 * n_remaining)
                         + f64::from(20 * n200 + 40 * n100 + 50 * n50)
-                })
-                .floor() as u32,
+                }) as u32,
                 remaining,
             );
 
@@ -442,8 +441,7 @@ impl<'map> ManiaPerformance<'map> {
                         (target - f64::from(40 * n_remaining + n320_weight * n320)
                             + f64::from(20 * n100 + 30 * n50))
                             / 20.0
-                    })
-                    .floor() as u32,
+                    }) as u32,
                     remaining,
                 );
 
@@ -458,8 +456,7 @@ impl<'map> ManiaPerformance<'map> {
                                 10 * n_remaining + n320_weight * n320 + 30 * n200 + 10 * n100,
                             ))
                             / 50.0
-                    })
-                    .ceil() as u32,
+                    }) as u32,
                     remaining,
                 );
 

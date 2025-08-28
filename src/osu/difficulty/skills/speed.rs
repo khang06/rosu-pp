@@ -1,4 +1,5 @@
-use std::{cmp, f64::consts::PI};
+use alloc::vec::Vec;
+use core::{cmp, f64::consts::PI};
 
 use crate::{
     any::difficulty::{

@@ -163,12 +163,17 @@
     clippy::cast_possible_wrap,
     clippy::manual_midpoint
 )]
+#![no_std]
+#![feature(core_float_math)]
 
 #[doc(inline)]
 pub use self::{
     any::{Difficulty, GradualDifficulty, GradualPerformance, Performance},
     model::{beatmap::Beatmap, mods::GameMods},
 };
+
+#[macro_use]
+extern crate alloc;
 
 #[macro_use]
 mod util;

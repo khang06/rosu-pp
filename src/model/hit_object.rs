@@ -1,5 +1,6 @@
-use std::cmp::Ordering;
+use core::cmp::Ordering;
 
+use alloc::boxed::Box;
 use rosu_map::section::{
     general::GameMode,
     hit_objects::{BorrowedCurve, CurveBuffers},

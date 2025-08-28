@@ -1,4 +1,4 @@
-use std::collections::HashMap;
+use hashbrown::HashMap;
 
 use crate::model::{control_point::TimingPoint, hit_object::HitObject};
 
